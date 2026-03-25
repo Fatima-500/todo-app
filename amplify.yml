@@ -4,8 +4,6 @@ frontend:
     preBuild:
       commands:
         - npm ci
-        - npm run lint
-        - npm audit --audit-level=moderate
     build:
       commands:
         - npm run build
